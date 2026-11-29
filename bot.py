@@ -9,7 +9,7 @@ import time
 # Configuration
 SEMALT_API_KEY = "070a999d92c8f12fb2dec8e0e7484bbf6fc10f9babf277debf5e5c3137b91e35"  # Remplacez par votre clé réelle
 SEMALT_API_URL = "https://api.semalt.com/v1/market-data"  # URL d'exemple, à ajuster selon l'API Semalt spécifique
-BOT_TOKEN = "8873432137:AAFMumLRqCzWP-u7JbBb6YwkrQf-KuZRYSQ"  # Remplacez par le token de votre bot Telegram
+BOT_TOKEN = "9116009379:AAHMgq1YEbpgGIUJeVw17HzDwtUFZE0gJxQ"  # Remplacez par le token de votre bot Telegram
 
 # Fonction pour récupérer les données de marché via Semalt API
 def get_market_data():
